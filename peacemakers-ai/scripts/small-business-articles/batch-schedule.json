@@ -570,9 +570,10 @@
       "slug": "calendly-and-scheduling-in-ai-implementations",
       "module": "batch10.py",
       "scheduled_date": "2026-11-30",
-      "status": "pending",
+      "status": "published",
       "series": "ai-implementation-tool-stack",
-      "cadence": "weekly"
+      "cadence": "weekly",
+      "published_date": "2026-11-30"
     },
     {
       "brief": 310,
