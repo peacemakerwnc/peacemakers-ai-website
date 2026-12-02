@@ -414,7 +414,8 @@
       "slug": "when-not-to-use-ai-in-your-business",
       "module": "batch9.py",
       "scheduled_date": "2026-12-02",
-      "status": "pending"
+      "status": "published",
+      "published_date": "2026-12-02"
     },
     {
       "brief": 227,
