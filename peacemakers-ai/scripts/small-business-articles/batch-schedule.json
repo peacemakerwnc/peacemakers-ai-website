@@ -422,7 +422,8 @@
       "slug": "ai-for-multi-location-small-businesses",
       "module": "batch9.py",
       "scheduled_date": "2026-12-04",
-      "status": "pending"
+      "status": "published",
+      "published_date": "2026-12-04"
     },
     {
       "brief": 228,
