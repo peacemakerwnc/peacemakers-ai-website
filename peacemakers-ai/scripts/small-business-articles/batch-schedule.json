@@ -430,7 +430,8 @@
       "slug": "ai-for-b2b-sales-follow-up",
       "module": "batch9.py",
       "scheduled_date": "2026-12-06",
-      "status": "pending"
+      "status": "published",
+      "published_date": "2026-12-06"
     },
     {
       "brief": 229,
