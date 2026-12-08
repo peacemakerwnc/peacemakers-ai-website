@@ -438,7 +438,8 @@
       "slug": "measuring-ai-adoption-across-your-team",
       "module": "batch9.py",
       "scheduled_date": "2026-12-08",
-      "status": "pending"
+      "status": "published",
+      "published_date": "2026-12-08"
     },
     {
       "brief": 230,
