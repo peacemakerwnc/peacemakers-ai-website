@@ -454,7 +454,8 @@
       "slug": "ai-for-seasonal-demand-planning",
       "module": "batch9.py",
       "scheduled_date": "2026-12-12",
-      "status": "pending"
+      "status": "published",
+      "published_date": "2026-12-12"
     },
     {
       "brief": 232,
