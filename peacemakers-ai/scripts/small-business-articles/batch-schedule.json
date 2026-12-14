@@ -597,9 +597,10 @@
       "slug": "loom-and-async-video-for-ai-training",
       "module": "batch10.py",
       "scheduled_date": "2026-12-14",
-      "status": "pending",
+      "status": "published",
       "series": "ai-implementation-tool-stack",
-      "cadence": "weekly"
+      "cadence": "weekly",
+      "published_date": "2026-12-14"
     },
     {
       "brief": 312,
