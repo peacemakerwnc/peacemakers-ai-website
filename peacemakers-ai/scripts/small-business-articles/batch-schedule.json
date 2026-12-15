@@ -462,7 +462,8 @@
       "slug": "ai-tools-for-solo-entrepreneurs",
       "module": "batch9.py",
       "scheduled_date": "2026-12-15",
-      "status": "pending"
+      "status": "published",
+      "published_date": "2026-12-15"
     },
     {
       "brief": 233,
