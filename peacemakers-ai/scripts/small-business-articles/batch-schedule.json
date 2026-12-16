@@ -470,7 +470,8 @@
       "slug": "building-an-ai-policy-for-employees",
       "module": "batch9.py",
       "scheduled_date": "2026-12-16",
-      "status": "pending"
+      "status": "published",
+      "published_date": "2026-12-16"
     },
     {
       "brief": 234,
