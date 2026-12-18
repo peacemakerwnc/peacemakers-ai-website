@@ -478,7 +478,8 @@
       "slug": "ai-for-customer-winback-campaigns",
       "module": "batch9.py",
       "scheduled_date": "2026-12-18",
-      "status": "pending"
+      "status": "published",
+      "published_date": "2026-12-18"
     },
     {
       "brief": 235,
