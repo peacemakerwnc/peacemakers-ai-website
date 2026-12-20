@@ -486,7 +486,8 @@
       "slug": "ai-for-year-end-business-review",
       "module": "batch9.py",
       "scheduled_date": "2026-12-20",
-      "status": "pending"
+      "status": "published",
+      "published_date": "2026-12-20"
     },
     {
       "brief": 236,
