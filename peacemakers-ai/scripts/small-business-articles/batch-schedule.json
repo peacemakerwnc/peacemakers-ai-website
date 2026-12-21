@@ -611,9 +611,10 @@
       "slug": "google-workspace-and-microsoft-365-ai-copilots",
       "module": "batch10.py",
       "scheduled_date": "2026-12-21",
-      "status": "pending",
+      "status": "published",
       "series": "ai-implementation-tool-stack",
-      "cadence": "weekly"
+      "cadence": "weekly",
+      "published_date": "2026-12-21"
     },
     {
       "brief": 313,
