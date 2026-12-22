@@ -494,7 +494,8 @@
       "slug": "ai-implementation-roadmap-90-days",
       "module": "batch9.py",
       "scheduled_date": "2026-12-22",
-      "status": "pending"
+      "status": "published",
+      "published_date": "2026-12-22"
     },
     {
       "brief": 301,
