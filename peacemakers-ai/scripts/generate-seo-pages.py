@@ -69,15 +69,18 @@ def head_block(
     canonical_path: str,
     depth: int,
     extra_schema: str = "",
+    robots: str = "",
 ) -> str:
     p = depth_prefix(depth)
     canonical = f"{SITE}{canonical_path}"
     og_image = f"{SITE}/assets/peacemakers-ai-logo.webp"
+    robots_tag = f'    <meta name="robots" content="{esc(robots)}" />\n' if robots else ""
     return f"""{analytics_head()}
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{esc(title)}</title>
     <meta name="description" content="{esc(description)}" />
+{robots_tag}
     <meta property="og:type" content="website" />
     <meta property="og:title" content="{esc(title)}" />
     <meta property="og:description" content="{esc(description)}" />
@@ -159,6 +162,8 @@ def footer_block(depth: int) -> str:
           <p><a class="footer-domain" href="/privacy-policy">Privacy Policy</a></p>
           <p><a class="footer-domain" href="/locations">Locations</a></p>
           <p><a class="footer-domain" href="/industries">Industries</a></p>
+          <p><a class="footer-domain" href="/books">Books</a></p>
+          <p><a class="footer-domain" href="https://websolutions.peacemakersai.com/">Websites</a></p>
         </div>
         <div>
           <h3>Get Started</h3>
@@ -181,12 +186,13 @@ def page_shell(
     depth: int,
     body: str,
     extra_schema: str = "",
+    robots: str = "",
 ) -> str:
     p = depth_prefix(depth)
     return f"""<!DOCTYPE html>
 <html lang="en" class="no-js" data-calendly-url="https://calendly.com/james-peacemakersai/30min" data-intro-calendly-url="https://calendly.com/james-peacemakersai">
   <head>
-{head_block(title=title, description=description, canonical_path=canonical_path, depth=depth, extra_schema=extra_schema)}
+{head_block(title=title, description=description, canonical_path=canonical_path, depth=depth, extra_schema=extra_schema, robots=robots)}
   </head>
   <body>
   <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-M5L8TPDF" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
@@ -207,6 +213,8 @@ def org_schema(depth: int) -> str:
         "@context": "https://schema.org",
         "@type": ["ProfessionalService", "Organization"],
         "name": "Peacemakers AI",
+        "legalName": "Peacemakers AI Solutions, LLC",
+        "alternateName": ["Peacemaker AI", "Peacemakers AI Solutions"],
         "url": "{SITE}",
         "logo": "{SITE}/assets/peacemakers-ai-logo.webp",
         "image": "{SITE}/assets/peacemakers-ai-logo.webp",
@@ -225,7 +233,7 @@ def org_schema(depth: int) -> str:
           {{"@type": "Country", "name": "United States"}}
         ],
         "serviceType": ["AI Consulting", "Business Process Automation", "Workflow Automation", "AI Implementation Roadmaps"],
-        "sameAs": ["{LINKEDIN}"]
+        "sameAs": ["{LINKEDIN}", "https://websolutions.peacemakersai.com/"]
       }}
     </script>"""
 
@@ -572,6 +580,7 @@ def city_content(state: dict, city: dict) -> str:
         depth=2,
         body=body,
         extra_schema=schema,
+        robots="noindex, follow",
     )
 
 
@@ -633,7 +642,6 @@ def generate_location_pages(loc_data: dict) -> list[str]:
                 ROOT / "locations" / slug / f"{city['slug']}.html",
                 city_content(state, city),
             )
-            urls.append(f"/locations/{slug}/{city['slug']}")
 
     return urls
 
@@ -728,6 +736,7 @@ def generate_sitemap(extra_urls: list[str]) -> None:
     static_urls = [
         "/",
         "/about",
+        "/books",
         "/contact",
         "/privacy-policy",
         "/scorecard",

@@ -24,34 +24,52 @@
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "Book",
-      "name": "Bible Stories to Color",
-      "alternateName": "Bible Stories to Color: 52 New Testament Adventures with Scripture References and Faith Lessons",
-      "description": "A New Testament coloring book for kids ages 6–10, with 52 adventures, scripture references, and faith lessons.",
-      "author": {
-        "@type": "Organization",
-        "name": "Peacemakers Publishing"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "Peacemakers Publishing",
-        "url": "https://www.peacemakersai.com/books"
-      },
-      "bookFormat": "https://schema.org/Paperback",
-      "inLanguage": "en",
-      "audience": {
-        "@type": "PeopleAudience",
-        "suggestedMinAge": 6,
-        "suggestedMaxAge": 10
-      },
-      "image": "https://www.peacemakersai.com/assets/books/bible-stories-to-color/cover-hero.jpg",
-      "url": "https://www.amazon.com/dp/B0HL2NYYXL",
-      "offers": {
-        "@type": "Offer",
-        "url": "https://www.amazon.com/dp/B0HL2NYYXL",
-        "availability": "https://schema.org/InStock",
-        "priceCurrency": "USD"
-      }
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://www.peacemakersai.com/#organization",
+          "name": "Peacemakers AI",
+          "legalName": "Peacemakers AI Solutions, LLC",
+          "alternateName": ["Peacemaker AI", "Peacemakers AI Solutions"],
+          "url": "https://www.peacemakersai.com/"
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://www.peacemakersai.com/books#publisher",
+          "name": "Peacemakers Publishing",
+          "url": "https://www.peacemakersai.com/books",
+          "parentOrganization": { "@id": "https://www.peacemakersai.com/#organization" }
+        },
+        {
+          "@type": "Book",
+          "@id": "https://www.peacemakersai.com/books#book",
+          "name": "Bible Stories to Color",
+          "alternateName": "Bible Stories to Color: 52 New Testament Adventures with Scripture References and Faith Lessons",
+          "description": "A New Testament coloring book for kids ages 6–10, with 52 adventures, scripture references, and faith lessons.",
+          "author": {
+            "@type": "Organization",
+            "name": "Peacemakers Publishing"
+          },
+          "publisher": { "@id": "https://www.peacemakersai.com/books#publisher" },
+          "bookFormat": "https://schema.org/Paperback",
+          "inLanguage": "en",
+          "identifier": "B0HL2NYYXL",
+          "audience": {
+            "@type": "PeopleAudience",
+            "suggestedMinAge": 6,
+            "suggestedMaxAge": 10
+          },
+          "image": "https://www.peacemakersai.com/assets/books/bible-stories-to-color/cover-hero.jpg",
+          "url": "https://www.peacemakersai.com/books",
+          "sameAs": "https://www.amazon.com/dp/B0HL2NYYXL",
+          "offers": {
+            "@type": "Offer",
+            "url": "https://www.amazon.com/dp/B0HL2NYYXL",
+            "availability": "https://schema.org/InStock",
+            "priceCurrency": "USD"
+          }
+        }
+      ]
     }
     </script>
     <style>
@@ -276,6 +294,7 @@
       .footer strong {
         font-family: "Fraunces", Georgia, serif; color: var(--deep); font-weight: 650;
       }
+      .footer a { color: var(--deep); }
 
       @keyframes rise {
         from { opacity: 0; transform: translateY(18px); }
@@ -434,6 +453,7 @@
     <footer class="footer">
       <div class="shell footer-inner">
         <p><strong>Peacemakers Publishing</strong> — activity books for families</p>
+        <p><a href="https://www.peacemakersai.com/">Peacemakers AI</a></p>
         <p>© 2026</p>
       </div>
     </footer>

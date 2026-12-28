@@ -6,10 +6,6 @@
     { "source": "/audit", "destination": "/peacemakers-ai/audit.html" },
     { "source": "/styles.css", "destination": "/peacemakers-ai/styles.css" },
     { "source": "/script.js", "destination": "/peacemakers-ai/script.js" },
-    { "source": "/assets/:path*", "destination": "/peacemakers-ai/assets/:path*" },
-    {
-      "source": "/peacemakers-ai-website.html",
-      "destination": "/peacemakers-ai/peacemakers-ai-website.html"
-    }
+    { "source": "/assets/:path*", "destination": "/peacemakers-ai/assets/:path*" }
   ]
 }
