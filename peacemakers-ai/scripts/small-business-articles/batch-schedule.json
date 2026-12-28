@@ -622,9 +622,10 @@
       "slug": "stripe-and-payments-in-ai-assisted-workflows",
       "module": "batch11.py",
       "scheduled_date": "2026-12-28",
-      "status": "pending",
+      "status": "published",
       "series": "ai-implementation-tool-stack",
-      "cadence": "weekly"
+      "cadence": "weekly",
+      "published_date": "2026-12-28"
     },
     {
       "brief": 314,
