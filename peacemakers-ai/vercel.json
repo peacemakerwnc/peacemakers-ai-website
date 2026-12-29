@@ -26,6 +26,26 @@
       "statusCode": 301
     },
     {
+      "source": "/design-test",
+      "destination": "https://bookdirect.peacemakersai.com/",
+      "statusCode": 301
+    },
+    {
+      "source": "/design-test.html",
+      "destination": "https://bookdirect.peacemakersai.com/",
+      "statusCode": 301
+    },
+    {
+      "source": "/peacemakers-ai-website",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/peacemakers-ai-website.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
       "source": "/ai-for-nonprofits",
       "destination": "/services/ai-strategy-nonprofits",
       "statusCode": 301
@@ -205,14 +225,6 @@
     {
       "source": "/audit",
       "destination": "/audit.html"
-    },
-    {
-      "source": "/design-test",
-      "destination": "/design-test.html"
-    },
-    {
-      "source": "/peacemakers-ai-website",
-      "destination": "/peacemakers-ai-website.html"
     },
     {
       "source": "/resources/what-is-an-ai-opportunity-blueprint",
